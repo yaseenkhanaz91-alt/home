@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Home Store</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body data-page="home">
+  <div class="announcement">Free Shipping On Orders Above $50</div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="./index.html">AI<span>HomeStore</span></a>
+      <nav class="menu" id="mainMenu">
+        <a href="./index.html">Home</a><a href="./pages/shop.html">Shop</a><a href="#categories">Categories</a><a href="#best-sellers">Best Sellers</a><a href="#footer">Contact</a>
+      </nav>
+      <div class="icon-group">
+        <button class="icon-btn">🔍</button><button class="icon-btn">👤</button>
+        <a class="icon-btn" href="./pages/cart.html">🛒 <span class="cart-badge" data-cart-count>0</span></a>
+        <button class="icon-btn mobile-toggle" id="mobileToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <h1>Smart Essentials For Modern Homes</h1>
+        <p>Inspired by Home Essentials style storefront layouts: discover curated daily-use products across kitchen, bath, storage, furniture, mats, and kids collections.</p>
+        <div class="btns"><a class="btn btn-primary" href="./pages/shop.html">Shop Now</a><a class="btn btn-outline" href="#categories">Explore Categories</a></div>
+      </div>
+      <div class="hero-card"><img src="https://picsum.photos/seed/hero-home-store/900/620" alt="Modern Home Essentials" /></div>
+    </section>
+
+    <section class="container section" id="categories">
+      <div class="section-title"><h2>Shop by Category</h2></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="container section">
+      <div class="section-title"><h2>Trending Products</h2></div>
+      <div class="product-slider" id="trendingProducts"></div>
+    </section>
+
+    <section class="container section"><div class="promo">MEGA SALE UP TO 50% OFF</div></section>
+
+    <section class="container section" id="best-sellers">
+      <div class="section-title"><h2>Best Sellers</h2><a href="./pages/shop.html">View all</a></div>
+      <div class="product-grid" id="bestSellers"></div>
+    </section>
+
+    <section class="container section">
+      <div class="benefits">
+        <article class="benefit"><h3>🚚 Free Shipping</h3><p class="muted">On orders above $50.</p></article>
+        <article class="benefit"><h3>🔐 Secure Payments</h3><p class="muted">100% protected checkout.</p></article>
+        <article class="benefit"><h3>↩ Easy Returns</h3><p class="muted">Hassle-free replacement policy.</p></article>
+        <article class="benefit"><h3>💬 24/7 Support</h3><p class="muted">Always here to assist you.</p></article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-title"><h2>What Customers Say</h2></div>
+      <div class="testimonials">
+        <article class="testimonial"><p>"Fantastic quality and quick delivery. My kitchen has never looked better."</p><strong>— Priya M.</strong></article>
+        <article class="testimonial"><p>"Love the curated collections. Easy checkout and clear product pages."</p><strong>— Arjun R.</strong></article>
+        <article class="testimonial"><p>"The floor mats and storage bins are exactly what I needed for my apartment."</p><strong>— Kavya S.</strong></article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="newsletter">
+        <div><h3>Join Our Newsletter</h3><p class="muted">Get exclusive deals and launch updates.</p></div>
+        <form><input type="email" placeholder="Enter your email" required /><button class="btn btn-primary" type="submit">Subscribe</button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container footer-grid">
+      <div><h4>Company</h4><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a></div>
+      <div><h4>Support</h4><a href="#">Contact</a><a href="#">Returns</a><a href="#">FAQ</a></div>
+      <div><h4>Categories</h4><a href="./pages/shop.html?category=Kitchen%20Essentials">Kitchen</a><a href="./pages/shop.html?category=Furniture">Furniture</a><a href="./pages/shop.html?category=Kids%20Essentials">Kids</a></div>
+      <div><h4>Social</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a></div>
+    </div>
+    <div class="container" style="padding-bottom:1rem;color:#94a3b8;">© <span data-year></span> AI Home Store</div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
